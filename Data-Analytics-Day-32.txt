@@ -1,0 +1,36 @@
+Topics + Explanations
+
+1)Normalization in SQL
+
+Organizing database tables to reduce redundancy and improve efficiency.
+
+Example: Splitting a single table of students and courses into two related tables (Students, Courses) using primary & foreign keys.
+
+
+2)Indexing in SQL
+
+Indexes speed up query performance by allowing faster data retrieval.
+
+Example: Creating an index on email column of a Users table makes searches faster.
+
+
+3)Pivot Tables in Excel
+
+A powerful Excel feature to summarize and analyze large datasets.
+
+Example: Generating a sales report by region and product category with just a drag-and-drop.
+
+
+4)Matplotlib Data Visualization
+
+Python’s go-to library for plotting graphs and charts.
+
+Example: Creating bar charts for monthly sales trends or line graphs for website traffic.
+
+
+5)Exploratory Data Analysis (EDA) Case Study
+
+Applying all above concepts together on a dataset.
+
+Example: Retail sales dataset → SQL normalization, indexing queries, pivot table summary, and matplotlib visualizations.
+
